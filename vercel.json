@@ -5,7 +5,8 @@
   ],
   "rewrites": [
     { "source": "/:site(register|student|rna|hha|bls|ceu)/", "destination": "https://jpaulcorpuz-gif.github.io/:site/" },
-    { "source": "/:site(register|student|rna|hha|bls|ceu)/:path*", "destination": "https://jpaulcorpuz-gif.github.io/:site/:path*" },
+    { "source": "/:site(register|student|rna|hha|bls|ceu)/:sub([^.]+)/", "destination": "https://jpaulcorpuz-gif.github.io/:site/:sub/" },
+    { "source": "/:site(register|student|rna|hha|bls|ceu)/:path*","destination": "https://jpaulcorpuz-gif.github.io/:site/:path*" },
     { "source": "/calace-tracker/assets/:path*", "destination": "https://jpaulcorpuz-gif.github.io/calace-tracker/assets/:path*" }
   ]
 }
