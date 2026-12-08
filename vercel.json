@@ -1,12 +1,15 @@
 {
   "trailingSlash": true,
   "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "register.calacenursingacademy.com" }], "destination": "/cna/", "permanent": false },
     { "source": "/", "destination": "/student/", "permanent": false }
   ],
   "rewrites": [
+    { "source": "/cna/", "has": [{ "type": "host", "value": "register.calacenursingacademy.com" }], "destination": "https://jpaulcorpuz-gif.github.io/register/" },
+    { "source": "/ceu/", "has": [{ "type": "host", "value": "register.calacenursingacademy.com" }], "destination": "https://jpaulcorpuz-gif.github.io/ceu/register/" },
     { "source": "/:site(register|student|rna|hha|bls|ceu)/", "destination": "https://jpaulcorpuz-gif.github.io/:site/" },
     { "source": "/:site(register|student|rna|hha|bls|ceu)/:sub([^.]+)/", "destination": "https://jpaulcorpuz-gif.github.io/:site/:sub/" },
-    { "source": "/:site(register|student|rna|hha|bls|ceu)/:path*","destination": "https://jpaulcorpuz-gif.github.io/:site/:path*" },
+    { "source": "/:site(register|student|rna|hha|bls|ceu)/:path*", "destination": "https://jpaulcorpuz-gif.github.io/:site/:path*" },
     { "source": "/calace-tracker/assets/:path*", "destination": "https://jpaulcorpuz-gif.github.io/calace-tracker/assets/:path*" }
   ]
 }
